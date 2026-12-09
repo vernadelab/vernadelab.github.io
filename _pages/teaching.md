@@ -18,6 +18,7 @@ nav_order: 4
     <a class="btn btn-outline-primary" href="https://download.cmutschler.de/lectures/UTN_RL_2026/05_Value_Function_Approximation-v15.html">Open Lecture 5: Model-Free Control II</a>
     <a class="btn btn-outline-primary" href="https://vernadelab.github.io/intro-rl/lecture-06-policy-gradient-1/">Open Lecture 6: Policy Gradient Methods I</a>
     <a class="btn btn-outline-primary" href="https://vernadelab.github.io/intro-rl/lecture-07-policy-gradient-2/">Open Lecture 7: Policy Gradient Methods II</a>
+    <a class="btn btn-outline-primary" href="https://vernadelab.github.io/intro-rl/lecture-08-policy-gradient-3/">Open Lecture 8: Modern Actor–Critic Methods</a>
   </div>
 </div>
 
@@ -30,7 +31,7 @@ nav_order: 4
 5. **Model-Free Control II (CM)** — [HTML lecture slides](https://download.cmutschler.de/lectures/UTN_RL_2026/05_Value_Function_Approximation-v15.html)
 6. **Policy Gradient Methods I** — [Interactive HTML lecture](https://vernadelab.github.io/intro-rl/lecture-06-policy-gradient-1/)
 7. **Policy Gradient Methods II** — [Interactive HTML lecture](https://vernadelab.github.io/intro-rl/lecture-07-policy-gradient-2/)
-8. **Policy Gradient Methods III**
+8. **Policy Gradient Methods III: Modern Actor–Critic Methods** — [Interactive HTML lecture](https://vernadelab.github.io/intro-rl/lecture-08-policy-gradient-3/) · [Companion Colab notebook](https://colab.research.google.com/drive/1ncjE3_lgs2NLec8gAvvhE0AXqm4NCpP0?usp=sharing)
 9. **Model-Based Reinforcement Learning I (CM)**
 10. **Model-Based Reinforcement Learning II (CM)**
 11. **Introduction to Exploration**
@@ -38,7 +39,7 @@ nav_order: 4
 
 Lectures marked **(CM)** are taught by [Christopher Mutschler](https://mlps-lab.de/christopher-mutschler/).
 
-The course schedule also includes a guest lecture, with the topic to be announced.
+**Guest lecture, December 17, 2026** — **Distributional Reinforcement Learning**, presented by [Carlo D’Eramo](https://www.caidas.uni-wuerzburg.de/en/rlcdm/team/carlo-deramo/) (University of Würzburg).
 
 ## Selected tutorials
 

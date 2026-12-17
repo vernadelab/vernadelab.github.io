@@ -39,7 +39,7 @@ nav_order: 4
 
 Lectures marked **(CM)** are taught by [Christopher Mutschler](https://mlps-lab.de/christopher-mutschler/).
 
-**Guest lecture, December 17, 2026** — **Distributional Reinforcement Learning**, presented by [Carlo D’Eramo](https://www.caidas.uni-wuerzburg.de/en/rlcdm/team/carlo-deramo/) (University of Würzburg).
+**Guest lecture, December 17, 2026** — **Distributional Reinforcement Learning**, presented by [Carlo D’Eramo](https://www.caidas.uni-wuerzburg.de/en/rlcdm/team/carlo-deramo/) (University of Würzburg). [Interactive slides](https://vernadelab.github.io/intro-rl/guest-lecture-distributional-rl/)
 
 ## Selected tutorials
 

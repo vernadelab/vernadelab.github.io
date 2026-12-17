@@ -39,6 +39,7 @@ nav_order: 4
 10. **Model-Based Reinforcement Learning II (CM)**
 11. **Introduction to Exploration**
 12. **Exploration in Deep RL and Modern RL Theory Questions**
+{: start="9"}
 
 Lectures marked **(CM)** are taught by [Christopher Mutschler](https://mlps-lab.de/christopher-mutschler/).
 

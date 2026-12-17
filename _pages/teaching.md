@@ -32,14 +32,15 @@ nav_order: 4
 6. **Policy Gradient Methods I** — [Interactive HTML lecture](https://vernadelab.github.io/intro-rl/lecture-06-policy-gradient-1/)
 7. **Policy Gradient Methods II** — [Interactive HTML lecture](https://vernadelab.github.io/intro-rl/lecture-07-policy-gradient-2/)
 8. **Policy Gradient Methods III: Modern Actor–Critic Methods** — [Interactive HTML lecture](https://vernadelab.github.io/intro-rl/lecture-08-policy-gradient-3/) · [Companion Colab notebook](https://colab.research.google.com/drive/1ncjE3_lgs2NLec8gAvvhE0AXqm4NCpP0?usp=sharing)
+
+🎓 **Guest lecture, December 17, 2026** — **Distributional Reinforcement Learning**, presented by [Carlo D’Eramo](https://literlgroup.com/) (University of Würzburg). [Interactive slides](https://vernadelab.github.io/intro-rl/guest-lecture-distributional-rl/)
+
 9. **Model-Based Reinforcement Learning I (CM)**
 10. **Model-Based Reinforcement Learning II (CM)**
 11. **Introduction to Exploration**
 12. **Exploration in Deep RL and Modern RL Theory Questions**
 
 Lectures marked **(CM)** are taught by [Christopher Mutschler](https://mlps-lab.de/christopher-mutschler/).
-
-**Guest lecture, December 17, 2026** — **Distributional Reinforcement Learning**, presented by [Carlo D’Eramo](https://www.caidas.uni-wuerzburg.de/en/rlcdm/team/carlo-deramo/) (University of Würzburg). [Interactive slides](https://vernadelab.github.io/intro-rl/guest-lecture-distributional-rl/)
 
 ## Selected tutorials
 
